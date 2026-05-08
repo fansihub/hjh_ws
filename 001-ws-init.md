@@ -1,6 +1,22 @@
 # clash 网络
 
+## Vscode
+clash 记得开启局域网连接
 
+setting.json
+```
+    "http.proxy": "http://127.0.0.1:7890",
+    "http.noProxy": [
+        "http://127.0.0.1:7890"
+    ],
+    "http.proxySupport": "on",
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.env.linux": {
+        "HTTPS_PROXY":"http://127.0.0.1:7890/",
+        "HTTP_PROXY":"http://127.0.0.1:7890/"
+
+    }
+```
 
 # 使用 Claude Code 
 ## 1. 安装 Node.js（Claude Code 依赖）：                                  
