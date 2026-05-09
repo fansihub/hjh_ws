@@ -39,3 +39,11 @@ setting.json
   请在终端运行这条命令（密码是 forlinx）：                             
                       
   ssh-copy-id lubancat
+
+  # gitea 
+
+  ## 避免每次都输入密码
+
+  git config --global credential.helper store
+
+  然后下一次 git push 输入一次用户名和 Token，以后会自动保存。
